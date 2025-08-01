@@ -1,0 +1,3 @@
+swap-interval: 5 # 교체 간격 (분 단위)
+random-events:
+  mob-spawn-chance: 0.2 # 교체 시 몹 소환 확률

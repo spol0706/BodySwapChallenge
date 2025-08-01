@@ -1,0 +1,15 @@
+name: BodySwapChallenge
+version: '1.0-SNAPSHOT'
+main: sbodyswapchallenge.bodySwapChallenge.BodySwapChallenge
+api-version: '1.21'
+authors: [ SPOL ]
+description: 스태프 키트
+website: https://github.com/spol0706
+commands:
+  bodyswap:
+    description: BodySwapChallenge commands
+    usage: /<command> [start|stop|reload] [<player>]
+permissions:
+  bodyswap.admin:
+    description: Allows access to bodyswap commands
+    default: op
